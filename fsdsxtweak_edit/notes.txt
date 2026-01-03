@@ -1,0 +1,101 @@
+Mats: 99; Ext Cams: 99; VC Cams: 99; Ldg Gears: 99; Contact pts: 99; Tanks: 9; Wgt Stations: 99; Exits: 99; Smk Emttrs: 99; Ballast: 99; Globals set; Global Ldg gear set;
+				
+
+				if (num_active_materials)
+				{
+					some_content = 1;
+					this->richTextBox1->AppendText(c_to_string("Materials: "));
+					this->richTextBox1->AppendText(Convert::ToString(num_active_materials));
+					this->richTextBox1->AppendText("\n");
+				}
+				
+				if (num_active_cameras)
+				{
+					some_content = 1;
+					this->richTextBox1->AppendText(c_to_string("Exterior cameras: "));
+					this->richTextBox1->AppendText(Convert::ToString(num_active_cameras));
+					this->richTextBox1->AppendText("\n");
+				}
+
+				if (num_active_vccameras)
+				{
+					some_content = 1;
+					this->richTextBox1->AppendText(c_to_string("VC cameras: "));
+					this->richTextBox1->AppendText(Convert::ToString(num_active_vccameras));
+					this->richTextBox1->AppendText("\n");
+				}
+				
+				if (num_active_gears)
+				{
+					some_content = 1;
+					this->richTextBox1->AppendText(c_to_string("Landing gear: "));
+					this->richTextBox1->AppendText(Convert::ToString(num_active_gears));
+					this->richTextBox1->AppendText("\n");
+				}
+
+				if (num_active_contacts)
+				{
+					some_content = 1;
+					this->richTextBox1->AppendText(c_to_string("Contact points: "));
+					this->richTextBox1->AppendText(Convert::ToString(num_active_contacts));
+					this->richTextBox1->AppendText("\n");
+				}
+				
+				if (num_active_tanks)
+				{
+					some_content = 1;
+					this->richTextBox1->AppendText(c_to_string("Fuel tanks: "));
+					this->richTextBox1->AppendText(Convert::ToString(num_active_tanks));
+					this->richTextBox1->AppendText("\n");
+				}
+				
+				if (num_active_stations)
+				{
+					some_content = 1;
+					this->richTextBox1->AppendText(c_to_string("Weight stations: "));
+					this->richTextBox1->AppendText(Convert::ToString(num_active_stations));
+					this->richTextBox1->AppendText("\n");
+				}
+
+				if (num_active_exits)
+				{
+					some_content = 1;
+					this->richTextBox1->AppendText(c_to_string("Exits: "));
+					this->richTextBox1->AppendText(Convert::ToString(num_active_exits));
+					this->richTextBox1->AppendText("\n");
+				}
+
+				if (num_active_smoke)
+				{
+					some_content = 1;
+					this->richTextBox1->AppendText(c_to_string("Smoke emitters: "));
+					this->richTextBox1->AppendText(Convert::ToString(num_active_smoke));
+					this->richTextBox1->AppendText("\n");
+				}
+
+				if (num_active_ballast)
+				{
+					some_content = 1;
+					this->richTextBox1->AppendText(c_to_string("Ballast tanks: "));
+					this->richTextBox1->AppendText(Convert::ToString(num_active_ballast));
+					this->richTextBox1->AppendText("\n");
+				}
+
+				if (uses_global_tweaks)
+				{
+					some_content = 1;
+					this->richTextBox1->AppendText("Global tweaks set");
+					this->richTextBox1->AppendText("\n");
+				}
+
+				if (uses_globalcontact)
+				{
+					some_content = 1;
+					this->richTextBox1->AppendText("Global landing gear tweaks set.");
+					this->richTextBox1->AppendText("\n");
+				}
+
+				if (!some_content)
+				{
+					this->richTextBox1->AppendText("No tweaks have been defined yet.\n");
+				}

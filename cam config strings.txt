@@ -1,0 +1,5 @@
+
+
+if (exists_in_config(cfgfile, section, "FixedLatitude"))
+if (exists_in_config(cfgfile, section, "FixedLongitude"))
+if (exists_in_config(cfgfile, section, "FixedAltitude"))

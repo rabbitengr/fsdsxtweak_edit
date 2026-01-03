@@ -1,0 +1,16 @@
+to top add
+
+if (partname->Contains("camera"))
+			 {				 
+				 //check if it already exists; if it does, skip it
+				 partname = partname->Replace("_", ".");				
+
+
+in block add after newname def
+
+string_to_c(partname, newname);
+
+replace get_newname with (also change the 7)
+
+int nameid = Convert::ToInt32(partname->Substring(7));	
+
